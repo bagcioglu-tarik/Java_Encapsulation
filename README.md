@@ -27,7 +27,7 @@ Proje sayımız ilerledikçe proje yönetimimizi kolaylaştırmak adına projele
 
 Aşağıdaki gibi bir test yapılabilir.
 
-INPUT
+#### INPUT
 Point first = new Point(6, 5);
 
 Point second = new Point(3, 1);
@@ -42,7 +42,7 @@ Point point = new Point(0,0);
 
 System.out.println("distance()= " + point.distance());
 
-OUTPUT
+#### OUTPUT
 distance(0,0)= 7.810249675906654
 
 distance(second)= 5.0
